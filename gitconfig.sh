@@ -1,5 +1,6 @@
 #!/bin/sh
 
+git config --global alias.amend "commit --amend"
 git config --global alias.fetchall "fetch --all --prune"
 git config --global alias.ff "merge --ff-only"
 git config --global alias.fixup "commit --amend --no-edit"
